@@ -16,19 +16,19 @@ Requirements Completed:
 
 5. Extra Shape Tool (star)
    I added a star shape tool which draws a 5-point star inside the box you drag. The star_points() calculates the corners to make the star
-   <image code>
+   ![Star Shape](Screenshots/Star_shape.png)
+   
    I also added a star shape on the preview_shape_drawing(event) function
-   <image code>
-   I also added a set_quick_color() function so that the current drawing color is immediately replaced when a quick color is clicked
-   <image code>
-   <image output>
+   ![Star Tool](Screenshots/Star_tool.png)
+   
 
-6. Confirm before clearing:
+7. Confirm before clearing:
    I added a confirmation dialogue box to check if the user wants to clear the canvas or not. Yes clears the canvas and No leaves the drawing as is.
    I just added a message box inside the clear_canvas
-   <image code>
-   <image output>
+      ![Clear canvas](Screenshots/Clear_canvas.png)
 
-7. Quick Colors
+8. Quick Colors
    I added 6 quick color buttons on which it changes the current drawing color immediately without having to select in the change color button.
    <image code>
+
+   I also added a set_quick_color() function so that the current drawing color is immediately replaced when a quick color is clicked
