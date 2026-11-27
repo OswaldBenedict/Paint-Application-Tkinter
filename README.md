@@ -29,6 +29,8 @@ Requirements Completed:
 
 8. Quick Colors
    I added 6 quick color buttons on which it changes the current drawing color immediately without having to select in the change color button.
-   <image code>
+      ![Quick Colors](Screenshots/Quick_Color2.png)
+      ![Quick Color](Screenshots/Quick_Color.png)
 
    I also added a set_quick_color() function so that the current drawing color is immediately replaced when a quick color is clicked
+   ![Set Quick Color](Screenshots/Set_Quick_Color.png)
