@@ -9,10 +9,11 @@ Requirements Completed:
 
 3. Filled shapes
    I added a filled shape checkbox (fill_var) which controls whether the shapes are filled with a color and has preview_fill() and image_fill() helpers which returns the fill color for the canvas preview and saved image
-   <image code>
-   <image output>
+   ![Filled Shape](Screenshots/fill_shapes.png)
+   ![fill Helper](Screenshots/fill_shapes_helper1.png)
+   ![Fill Helper](Screenshots/fill_shapes_helper2.png)
 
-4. Extra Shape Tool (star)
+5. Extra Shape Tool (star)
    I added a star shape tool which draws a 5-point star inside the box you drag. The star_points() calculates the corners to make the star
    <image code>
    I also added a star shape on the preview_shape_drawing(event) function
@@ -21,12 +22,12 @@ Requirements Completed:
    <image code>
    <image output>
 
-5. Confirm before clearing:
+6. Confirm before clearing:
    I added a confirmation dialogue box to check if the user wants to clear the canvas or not. Yes clears the canvas and No leaves the drawing as is.
    I just added a message box inside the clear_canvas
    <image code>
    <image output>
 
-6. Quick Colors
+7. Quick Colors
    I added 6 quick color buttons on which it changes the current drawing color immediately without having to select in the change color button.
    <image code>
