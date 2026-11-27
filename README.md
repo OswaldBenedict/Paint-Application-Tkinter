@@ -1,6 +1,6 @@
 # Paint-Application-Tkinter
 
-Requirements Completed:
+# Requirements Completed:
 # 1. Bigger Brush Range
    I adjusted the brush range from 30 to 100
    
@@ -26,7 +26,8 @@ Requirements Completed:
 # 4. Confirm before clearing:
    I added a confirmation dialogue box to check if the user wants to clear the canvas or not. Yes clears the canvas and No leaves the drawing as is.
    I just added a message box inside the clear_canvas
-      ![Clear canvas](Screenshots/Clear_canvas.png)
+     
+   ![Clear canvas](Screenshots/Clear_canvas.png)
 
 # 5. Quick Colors
    I added 6 quick color buttons on which it changes the current drawing color immediately without having to select in the change color button.
