@@ -10,6 +10,7 @@ Requirements Completed:
 3. Filled shapes
    I added a filled shape checkbox (fill_var) which controls whether the shapes are filled with a color and has preview_fill() and image_fill() helpers which returns the fill color for the canvas preview and saved image
    ![Filled Shape](Screenshots/fill_shapes.png)
+   
    ![fill Helper](Screenshots/fill_shapes_helper1.png)
    ![Fill Helper](Screenshots/fill_shapes_helper2.png)
 
