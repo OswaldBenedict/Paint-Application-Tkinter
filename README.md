@@ -4,14 +4,15 @@ Requirements Completed:
 1. Bigger Brush Range
    I adjusted the brush range from 30 to 100
    ![Slider](Screenshots/Slider.png)
+   
    to change the brush range from 30 to 100, i just change the value of to= variable into 100
 
-2. Filled shapes
+3. Filled shapes
    I added a filled shape checkbox (fill_var) which controls whether the shapes are filled with a color and has preview_fill() and image_fill() helpers which returns the fill color for the canvas preview and saved image
    <image code>
    <image output>
 
-3. Extra Shape Tool (star)
+4. Extra Shape Tool (star)
    I added a star shape tool which draws a 5-point star inside the box you drag. The star_points() calculates the corners to make the star
    <image code>
    I also added a star shape on the preview_shape_drawing(event) function
