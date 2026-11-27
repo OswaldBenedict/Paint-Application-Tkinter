@@ -35,4 +35,8 @@
       ![Quick Color](Screenshots/Quick_Color.png)
 
    I also added a set_quick_color() function so that the current drawing color is immediately replaced when a quick color is clicked
+   
    ![Set Quick Color](Screenshots/Set_Quick_Color.png)
+
+# UI Design
+   ![UI Design](UI_Design.png)
