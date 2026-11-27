@@ -3,6 +3,7 @@
 Requirements Completed:
 # 1. Bigger Brush Range
    I adjusted the brush range from 30 to 100
+   
    ![Slider](Screenshots/Slider.png)
    
    to change the brush range from 30 to 100, i just change the value of to= variable into 100
